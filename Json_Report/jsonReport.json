@@ -1,0 +1,418 @@
+[
+  {
+    "line": 3,
+    "elements": [
+      {
+        "line": 21,
+        "name": "To pass valid and invalid for username and password",
+        "description": "",
+        "id": "to-do-adactin-hotel-login-functionalities-for-multiple-times;to-pass-valid-and-invalid-for-username-and-password;;2",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 6042982900,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "To use firefox browser",
+            "match": {
+              "location": "AdactinOutline.toUseFirefoxBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1801980500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the Adactin app url",
+            "match": {
+              "location": "AdactinOutline.toLaunchTheAdactinAppUrl()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 220697900,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "To fill values \"harrypotter\" in desired name textbox",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"harrypotter\"",
+                  "offset": 15
+                }
+              ],
+              "location": "AdactinOutline.toFillValuesInDesiredNameTextbox(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 37192800,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "To fill values \"janedoe@12\" in desired password textbox",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"janedoe@12\"",
+                  "offset": 15
+                }
+              ],
+              "location": "AdactinOutline.toFillValuesInDesiredPasswordTextbox(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 342823300,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To click the button to enter",
+            "match": {
+              "location": "AdactinOutline.toClickTheButtonToEnter()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 214100,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "To close the Adactin browser",
+            "match": {
+              "location": "AdactinOutline.toCloseTheAdactinBrowser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@AdactinOutline"
+          }
+        ]
+      },
+      {
+        "line": 22,
+        "name": "To pass valid and invalid for username and password",
+        "description": "",
+        "id": "to-do-adactin-hotel-login-functionalities-for-multiple-times;to-pass-valid-and-invalid-for-username-and-password;;3",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 5172523600,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "To use firefox browser",
+            "match": {
+              "location": "AdactinOutline.toUseFirefoxBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1653280000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the Adactin app url",
+            "match": {
+              "location": "AdactinOutline.toLaunchTheAdactinAppUrl()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 95955100,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "To fill values \"hermionegranger\" in desired name textbox",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"hermionegranger\"",
+                  "offset": 15
+                }
+              ],
+              "location": "AdactinOutline.toFillValuesInDesiredNameTextbox(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 23229100,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "To fill values \"johndoe@19\" in desired password textbox",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"johndoe@19\"",
+                  "offset": 15
+                }
+              ],
+              "location": "AdactinOutline.toFillValuesInDesiredPasswordTextbox(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 594745700,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To click the button to enter",
+            "match": {
+              "location": "AdactinOutline.toClickTheButtonToEnter()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 62300,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "To close the Adactin browser",
+            "match": {
+              "location": "AdactinOutline.toCloseTheAdactinBrowser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@AdactinOutline"
+          }
+        ]
+      },
+      {
+        "line": 23,
+        "name": "To pass valid and invalid for username and password",
+        "description": "",
+        "id": "to-do-adactin-hotel-login-functionalities-for-multiple-times;to-pass-valid-and-invalid-for-username-and-password;;4",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 5353135200,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "To use firefox browser",
+            "match": {
+              "location": "AdactinOutline.toUseFirefoxBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1496034700,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the Adactin app url",
+            "match": {
+              "location": "AdactinOutline.toLaunchTheAdactinAppUrl()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 105255800,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "To fill values \"ronaldweasley\" in desired name textbox",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"ronaldweasley\"",
+                  "offset": 15
+                }
+              ],
+              "location": "AdactinOutline.toFillValuesInDesiredNameTextbox(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 35239000,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "To fill values \"lisa@1208\" in desired password textbox",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"lisa@1208\"",
+                  "offset": 15
+                }
+              ],
+              "location": "AdactinOutline.toFillValuesInDesiredPasswordTextbox(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 706187900,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To click the button to enter",
+            "match": {
+              "location": "AdactinOutline.toClickTheButtonToEnter()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 57200,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "To close the Adactin browser",
+            "match": {
+              "location": "AdactinOutline.toCloseTheAdactinBrowser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@AdactinOutline"
+          }
+        ]
+      },
+      {
+        "line": 24,
+        "name": "To pass valid and invalid for username and password",
+        "description": "",
+        "id": "to-do-adactin-hotel-login-functionalities-for-multiple-times;to-pass-valid-and-invalid-for-username-and-password;;5",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 5296270800,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "To use firefox browser",
+            "match": {
+              "location": "AdactinOutline.toUseFirefoxBrowser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1708212800,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the Adactin app url",
+            "match": {
+              "location": "AdactinOutline.toLaunchTheAdactinAppUrl()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 97883900,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "To fill values \"rn15021992\" in desired name textbox",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rn15021992\"",
+                  "offset": 15
+                }
+              ],
+              "location": "AdactinOutline.toFillValuesInDesiredNameTextbox(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 49040600,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "To fill values \"RaguNarthu1502\" in desired password textbox",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"RaguNarthu1502\"",
+                  "offset": 15
+                }
+              ],
+              "location": "AdactinOutline.toFillValuesInDesiredPasswordTextbox(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1039642200,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To click the button to enter",
+            "match": {
+              "location": "AdactinOutline.toClickTheButtonToEnter()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 56500,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "To close the Adactin browser",
+            "match": {
+              "location": "AdactinOutline.toCloseTheAdactinBrowser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@AdactinOutline"
+          }
+        ]
+      }
+    ],
+    "name": "To do Adactin Hotel login functionalities for multiple times",
+    "description": "",
+    "id": "to-do-adactin-hotel-login-functionalities-for-multiple-times",
+    "keyword": "Feature",
+    "uri": "C:/Users/Ragunath/eclipse-workspace/Cucumber_MPro/src/test/resources/AdactinOutline.feature",
+    "tags": [
+      {
+        "name": "@AdactinOutline",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="4" time="31.878892">
+    <testcase classname="To do Adactin Hotel login functionalities for multiple times" name="To pass valid and invalid for username and password" time="8.450489">
+        <system-out><![CDATA[Given To use firefox browser................................................passed
+When To launch the Adactin app url..........................................passed
+And To fill values "harrypotter" in desired name textbox....................passed
+And To fill values "janedoe@12" in desired password textbox.................passed
+And To click the button to enter............................................passed
+Then To close the Adactin browser...........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Adactin Hotel login functionalities for multiple times" name="To pass valid and invalid for username and password 2" time="7.540275">
+        <system-out><![CDATA[Given To use firefox browser................................................passed
+When To launch the Adactin app url..........................................passed
+And To fill values "hermionegranger" in desired name textbox................passed
+And To fill values "johndoe@19" in desired password textbox.................passed
+And To click the button to enter............................................passed
+Then To close the Adactin browser...........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Adactin Hotel login functionalities for multiple times" name="To pass valid and invalid for username and password 3" time="7.696625">
+        <system-out><![CDATA[Given To use firefox browser................................................passed
+When To launch the Adactin app url..........................................passed
+And To fill values "ronaldweasley" in desired name textbox..................passed
+And To fill values "lisa@1208" in desired password textbox..................passed
+And To click the button to enter............................................passed
+Then To close the Adactin browser...........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Adactin Hotel login functionalities for multiple times" name="To pass valid and invalid for username and password 4" time="8.191503">
+        <system-out><![CDATA[Given To use firefox browser................................................passed
+When To launch the Adactin app url..........................................passed
+And To fill values "rn15021992" in desired name textbox.....................passed
+And To fill values "RaguNarthu1502" in desired password textbox.............passed
+And To click the button to enter............................................passed
+Then To close the Adactin browser...........................................passed
+]]></system-out>
+    </testcase>
+</testsuite>
